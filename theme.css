@@ -1,0 +1,66 @@
+/* CSS media queries follow system changes immediately, without JavaScript. */
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --bg: #f6f5f2;
+    --panel: #ffffff;
+    --border: #deddd9;
+    --muted: #6b6c74;
+    --text: #232426;
+    --accent: #b94320;
+  }
+
+  .sidebar { background: #eeede9; }
+  .brand-mark, .primary { background: #fa784c; border-color: #fa784c; }
+  .workspace { background: #f9f8f5; }
+  .workspace-icon { background: #e7dccb; color: #70502d; }
+  .library-status-icon { background: #dddcd7; }
+  .nav-label, .breadcrumbs, .eyebrow, .results-bar,
+  .stat small, .stat-value span, .stat-label,
+  .topbar-right, .title-row p, .artist, .card-footer,
+  .tab, .library-tools button, .library-status button,
+  .collection-label button, .icon-button, .detail-artist,
+  .muted, form label, footer { color: #686971; }
+  .nav-item { color: #585a62; }
+  .nav-item.active { background: #f5dfd3; color: var(--accent); }
+  .nav-item.active .nav-count { background: #edc7b5; }
+  .breadcrumbs b { color: #4e5057; }
+  .breadcrumbs span { color: #9c9b96; }
+  .topbar-right button { border-color: #a4a39e; }
+
+  .stat, .track-card, .search, .filter-reset, select {
+    background: var(--panel);
+  }
+  .track-card:hover { border-color: #bd9f8e; }
+  .stat-feature { background: linear-gradient(110deg, #f3e5d6, #f9f3ea); border-color: #e3cfb9; }
+  .stat-feature .stat-label, .stat-feature small { color: #826144; }
+  .feature-orbit { color: #e2c6a9; }
+  .studio-note { background: linear-gradient(130deg, #eae2d7, #f6f1e9); border-color: #ded2c3; }
+  .studio-note svg, .studio-note p { color: #806b56; }
+  .note-line { background: #a78c6e; }
+
+  .tab.active { color: var(--text); }
+  .tab span { background: #e4e2dc; color: #585951; }
+  .tool-divider { border-color: var(--border); }
+  .library-tools .view-button.active { background: #e3e1dc; color: #292a2e; }
+  .search input, form input, form select, textarea { color: var(--text); }
+  input::placeholder, textarea::placeholder { color: #797a80; opacity: 1; }
+  .search svg, .filter-reset { color: #686971; }
+  .search kbd { color: #74756e; border-color: #d7d4cb; }
+  select, .results-bar select { color: #55575e; }
+  .tag { background: #eeede9; color: #62646c; }
+  .card-footer { border-color: var(--border); }
+  .card-footer button { color: #666971; }
+  .local-dot { background: #397455; }
+  footer .local-dot { background: #66745a; }
+  .empty { color: #686971; }
+  .empty h2 { color: var(--text); }
+
+  dialog { background: #fff; border-color: var(--border); box-shadow: 0 30px 100px #25201830; }
+  dialog::backdrop { background: #28252060; }
+  form input, form select, textarea { background: #faf9f6; border-color: #d6d4ce; }
+  .secondary { border-color: #d6d4ce; }
+  .detail-notes { color: #555860; }
+  .danger { color: #b5372c; }
+  .toast { background: #edf4e6; border-color: #a0b38b; color: #3c562f; }
+}

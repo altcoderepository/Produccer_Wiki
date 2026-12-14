@@ -1,0 +1,6 @@
+{
+  "name": "beatbase",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "dev": "node server.mjs", "start": "node server.mjs", "build": "node scripts/build.mjs", "check": "node --check app.js && node --check server.mjs && node --check data.mjs && node --check scripts/build.mjs", "test": "node --test data.test.mjs" }
+}
