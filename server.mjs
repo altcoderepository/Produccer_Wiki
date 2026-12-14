@@ -4,6 +4,7 @@ import path from 'node:path';
 const root = process.cwd();
 const port = Number(process.env.PORT || 3000);
 http.createServer(async (req, res) => {
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
     const file = path.resolve(root, '.' + (pathname === '/' ? '/index.html' : pathname));
